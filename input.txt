@@ -1,0 +1,4 @@
+SELECT name, age, score
+FROM students
+WHERE age >= 18 AND score > 80
+ORDER BY score DESC;
